@@ -1,0 +1,18 @@
+{
+  "source": {
+    "author": "А. К. Амиров",
+    "title": "Фотосуреттерді қалпына келтіру модельдерін оқытуға арналған синтетикалық ақауларды жасау әдістері",
+    "page": 2,
+    "table": 1
+  },
+  "maskSize": [512, 512],
+  "trialsPerCombination": 40,
+  "seed": 20261126,
+  "rows": [
+    { "defect": "Царапины", "firstPass": 118, "afterSelection": 120, "trials": 120, "meanAttempts": 1.02 },
+    { "defect": "Трещины", "firstPass": 119, "afterSelection": 120, "trials": 120, "meanAttempts": 1.01 },
+    { "defect": "Пятна", "firstPass": 99, "afterSelection": 120, "trials": 120, "meanAttempts": 1.23 },
+    { "defect": "Разрывы по краям", "firstPass": 64, "afterSelection": 120, "trials": 120, "meanAttempts": 1.92 }
+  ],
+  "total": { "defect": "Всего", "firstPass": 400, "afterSelection": 480, "trials": 480, "meanAttempts": 1.29 }
+}
